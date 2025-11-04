@@ -1,6 +1,6 @@
 from functools import reduce
 
-# Función para procesar números ingresados por el usuario
+""" Función para procesar números ingresados por el usuario"""
 def procesar_numeros(entrada_numero):
     try:
         numeros = [int(n.strip()) for n in entrada_numero.split(",")]
@@ -10,14 +10,13 @@ def procesar_numeros(entrada_numero):
     except ValueError:
         print(" Error: asegúrate de ingresar solo números separados por comas.")
 
-# Función para procesar texto ingresado por el usuario
+""" Función para procesar números ingresados por el usuario"""
 def procesar_texto(texto):
 
     palabras = [p.strip() for p in texto.split(",")]
     frase = reduce(lambda x, y: x + y, palabras)
     return frase
-
-# Ejecución del programa
+""" Funcio en la cual se ejecuta el programa"""
 def main():
     entrada_numero = input("Ingresa números separados por comas: ")
     texto = input("Ingresa palabras o frases separadas por comas: ")

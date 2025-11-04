@@ -6,12 +6,6 @@ def crear_perfil(nombre: str, edad: int, *hobbies: str, **redes_sociales: str) -
    se genera un perfil donde se podra agrgar diferente informacion de usuario
    las cuales seran
 
-    Parámetros:
-    - nombre (str): Nombre del usuario.
-    - edad (int): Edad del usuario.
-    - *hobbies (str): Lista de hobbies del usuario.
-    - **redes_sociales (str): Diccionario de redes sociales con el nombre de la red como clave y el usuario como valor.
-
 
     """
     perfil = f"\n Nombre: {nombre}\nEdad: {edad}\n"
