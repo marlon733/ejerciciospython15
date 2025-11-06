@@ -1,6 +1,6 @@
 import pytest
 from ejercicio_4 import aplicar_validador, email_valido, mayor_a_10, nombre_valido, pedir_opcion  # Cambia 'tu_modulo' al nombre de tu archivo
-# Pruebas para aplicar_validador
+
 def test_aplicar_validador_con_emails():
     datos = ["user@example.com", "invalid", "test@domain.org"]
     resultado = aplicar_validador(datos, email_valido)

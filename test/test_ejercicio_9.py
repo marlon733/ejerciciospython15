@@ -11,7 +11,7 @@ def test_procesar_numeros_suma_correcta():
 def test_procesar_numeros_entrada_invalida(capsys):
     entrada = "1, dos, 3"
     resultado = procesar_numeros(entrada)
-    assert resultado is None  # La función no retorna nada en caso de error
+    assert resultado is None
     captured = capsys.readouterr()
     assert "Error: asegúrate de ingresar solo números separados por comas." in captured.out
 

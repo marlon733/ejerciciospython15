@@ -6,7 +6,7 @@ def test_aplicar_descuento():
         {"nombre": "Pantalón", "precio": 80000}
     ]
     resultado = aplicar_descuento(productos)
-    esperado = [45000.0, 72000.0]  # 10% descuento
+    esperado = [45000.0, 72000.0]
     assert resultado == esperado
 
 def test_aplicar_descuento_lista_vacia():

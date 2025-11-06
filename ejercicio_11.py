@@ -9,9 +9,9 @@ ARCHIVO_TAREAS = "tareas.txt"
 def agregar_tarea(tarea: str):
     with open(ARCHIVO_TAREAS, "a", encoding="utf-8") as archivo:
         archivo.write(tarea + "\n")
-    print("✅ Tarea agregada.")
+    print("Tarea agregada.")
 
-"""Abre eñ archivo em modo lector,para ver todo las lineas """
+"""Abre eñ archivo en modo lector,para ver todo las lineas """
 def ver_tareas() -> list[str]:
     try:
         with open(ARCHIVO_TAREAS, "r", encoding="utf-8") as archivo:
@@ -54,6 +54,6 @@ def main():
         else:
             print(" Opción inválida")
 
-# Ejecutar el programa
+
 if __name__ == "__main__":
     main()
