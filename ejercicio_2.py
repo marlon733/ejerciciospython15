@@ -1,4 +1,3 @@
-from typing import Tuple, Dict
 
 
 def crear_perfil(nombre: str, edad: int, *hobbies: str, **redes_sociales: str) -> str:
